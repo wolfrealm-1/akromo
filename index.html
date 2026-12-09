@@ -1,0 +1,890 @@
+<!doctype html>
+<html lang="pt-BR" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>AKROMO — Salão de Beleza &amp; Instituto | Beleza que transforma</title>
+  <meta name="description" content="AKROMO é salão de beleza e instituto de formação em São Paulo. Cortes autorais, coloração, tratamentos, maquiagem, nail design, estética e cursos profissionalizantes. Agende sua transformação.">
+  <meta name="theme-color" content="#050507">
+  <meta name="color-scheme" content="dark">
+  <meta name="robots" content="index, follow">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="AKROMO">
+  <meta property="og:title" content="AKROMO — Beleza que transforma. Poder que floresce.">
+  <meta property="og:description" content="Salão de beleza e instituto de formação. Uma experiência cinematográfica de beleza, poder e transformação feminina.">
+  <meta property="og:image" content="assets/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="AKROMO — lótus cromada sobre pétalas violetas e água escura">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="AKROMO — Beleza que transforma. Poder que floresce.">
+  <meta name="twitter:description" content="Salão de beleza e instituto de formação. Beleza, poder e transformação feminina.">
+  <meta name="twitter:image" content="assets/og-image.jpg">
+
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+
+  <link rel="preload" as="image" href="assets/logo-wordmark-alpha.webp" fetchpriority="high">
+
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/vendor/lenis.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/sections.css">
+  <link rel="stylesheet" href="css/effects.css">
+
+  <script>document.documentElement.classList.remove('no-js');document.documentElement.classList.add('js');</script>
+  <noscript>
+    <style>
+      .preloader,.cursor,.scroll-progress{display:none!important}
+      [data-reveal]{opacity:1!important;transform:none!important}
+      .split__inner{transform:none!important}
+      .hero__bg-image{transform:none!important}
+    </style>
+  </noscript>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BeautySalon",
+    "name": "AKROMO — Salão de Beleza & Instituto de Beleza",
+    "description": "Salão de beleza e instituto de formação profissional em São Paulo. Cabelo, coloração, tratamentos, maquiagem, nail design, estética e cursos.",
+    "image": "assets/logo-keyvisual.jpg",
+    "telephone": "+55 11 99999-9999",
+    "email": "contato@akromo.com.br",
+    "priceRange": "$$$",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Av. Paulista, 1000",
+      "addressLocality": "São Paulo",
+      "addressRegion": "SP",
+      "addressCountry": "BR"
+    },
+    "sameAs": ["https://www.instagram.com/akromo"]
+  }
+  </script>
+</head>
+<body>
+
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader__inner">
+      <img class="preloader__mark" src="assets/logo-lotus-alpha.webp" alt="" width="484" height="376" decoding="async">
+      <p class="preloader__word">AKROMO</p>
+    </div>
+    <div class="preloader__meta">
+      <span>AKROMO · SÃO PAULO</span>
+      <span class="preloader__count" id="preloaderCount">000</span>
+    </div>
+    <div class="preloader__bar" aria-hidden="true"><span></span></div>
+  </div>
+
+  <div class="scroll-progress" aria-hidden="true"><span id="scrollProgress"></span></div>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="vignette" aria-hidden="true"></div>
+
+  <div class="cursor is-hidden" id="cursor" aria-hidden="true">
+    <span class="cursor__dot"></span>
+    <span class="cursor__ring"><span class="cursor__label"></span></span>
+  </div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header__inner">
+      <a class="brand" href="#inicio" aria-label="AKROMO — voltar ao início">
+        <img class="brand__mark" src="assets/logo-lotus-alpha.webp" alt="" width="484" height="376" decoding="async">
+        <span class="brand__text">AKROMO<small>SALÃO &amp; INSTITUTO</small></span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Navegação principal">
+        <a href="#essencia" data-nav>Essência</a>
+        <a href="#servicos" data-nav>Serviços</a>
+        <a href="#instituto" data-nav>Instituto</a>
+        <a href="#cursos" data-nav>Cursos</a>
+        <a href="#galeria" data-nav>Galeria</a>
+        <a href="#contato" data-nav>Contato</a>
+      </nav>
+
+      <div class="header__actions">
+        <a class="btn btn--primary btn--sm header__cta" href="#agendamento" data-magnetic>
+          <span>Agendar</span>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M17 7H8M17 7v9"/></svg>
+        </a>
+        <button class="menu-toggle" type="button" id="menuToggle" aria-expanded="false" aria-controls="mobileMenu" aria-label="Abrir menu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu" role="dialog" aria-modal="true" aria-label="Menu de navegação" aria-hidden="true" inert>
+    <div class="mobile-menu__top container">
+      <a class="brand" href="#inicio" aria-label="AKROMO — voltar ao início">
+        <img class="brand__mark" src="assets/logo-lotus-alpha.webp" alt="" width="484" height="376" decoding="async">
+        <span class="brand__text">AKROMO<small>SALÃO &amp; INSTITUTO</small></span>
+      </a>
+      <button class="mobile-menu__close" type="button" id="menuClose" aria-label="Fechar menu">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+
+    <nav class="mobile-menu__nav container" aria-label="Menu móvel">
+      <a href="#essencia"><span>01</span>Essência</a>
+      <a href="#servicos"><span>02</span>Serviços</a>
+      <a href="#instituto"><span>03</span>Instituto</a>
+      <a href="#cursos"><span>04</span>Cursos</a>
+      <a href="#galeria"><span>05</span>Galeria</a>
+      <a href="#depoimentos"><span>06</span>Depoimentos</a>
+      <a href="#agendamento"><span>07</span>Agendamento</a>
+      <a href="#contato"><span>08</span>Contato</a>
+    </nav>
+
+    <div class="mobile-menu__foot container">
+      <a class="btn btn--primary" href="#agendamento">Agendar experiência</a>
+      <div class="mobile-menu__socials">
+        <a href="https://www.instagram.com/akromo" target="_blank" rel="noopener" aria-label="Instagram da AKROMO">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor" stroke="none"/></svg>
+          Instagram
+        </a>
+        <a href="https://www.tiktok.com/@akromo" target="_blank" rel="noopener" aria-label="TikTok da AKROMO">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3v10.6a4.4 4.4 0 1 1-3.4-4.3"/><path d="M14 3c.4 2.5 2 4.1 4.5 4.4"/></svg>
+          TikTok
+        </a>
+        <a href="https://wa.me/5511999999999" target="_blank" rel="noopener" data-wa aria-label="WhatsApp da AKROMO">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 11.6a8.4 8.4 0 0 1-12.4 7.4L4 20l1.1-4a8.4 8.4 0 1 1 15.4-4.4Z"/><path d="M9 8.5c.4 2.6 2 4.2 4.6 4.6l1-1.3 1.8.7c-.2 1.1-.9 1.8-2 2-3.2-.3-5.6-2.7-5.9-5.9.2-1.1.9-1.8 2-2l.7 1.8L9 8.5Z"/></svg>
+          WhatsApp
+        </a>
+      </div>
+      <p class="mobile-menu__note">BELA QUE TRANSFORMA · PODER QUE FLORESCE</p>
+    </div>
+  </div>
+
+  <main id="conteudo">
+
+    <!-- HERO -->
+    <section class="hero" id="inicio" aria-labelledby="heroTitle">
+      <div class="hero__bg" aria-hidden="true">
+        <div class="hero__bg-image" data-parallax data-speed="0.07"></div>
+        <div class="hero__shade"></div>
+        <div class="hero__glow hero__glow--1"></div>
+        <div class="hero__glow hero__glow--2"></div>
+        <div class="hero__glow hero__glow--3"></div>
+        <div class="hero__hairlines"></div>
+        <div class="hero__orb"></div>
+        <div class="neon-dots"></div>
+      </div>
+
+      <div class="petals" id="petalsHero" aria-hidden="true"></div>
+      <canvas class="dust" id="dustHero" aria-hidden="true"></canvas>
+
+      <div class="container hero__inner">
+        <div class="hero__meta">
+          <span>SALÃO &amp; INSTITUTO DE BELEZA</span>
+          <span class="hero__meta-right">SÃO PAULO — BRASIL</span>
+        </div>
+
+        <div class="hero__center">
+          <p class="hero__eyebrow">A CASA DA TRANSFORMAÇÃO</p>
+          <img class="hero__lotus" src="assets/logo-lotus-alpha.webp" alt="" width="484" height="376" decoding="async">
+          <h1 class="hero__title" id="heroTitle">
+            <span class="sr-only">AKROMO — Beleza que transforma. Poder que floresce.</span>
+            <img src="assets/logo-wordmark-alpha.webp" alt="" width="1220" height="247" fetchpriority="high" decoding="async">
+          </h1>
+          <p class="hero__brandline"><span>BELEZA QUE TRANSFORMA.</span><span>PODER QUE FLORESCE.</span></p>
+          <p class="hero__sub">Não é apenas beleza. É o despertar de uma nova versão de você.</p>
+          <div class="hero__ctas">
+            <a class="btn btn--primary" href="#agendamento" data-magnetic>
+              <span>Agendar experiência</span>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M17 7H8M17 7v9"/></svg>
+            </a>
+            <a class="btn btn--ghost" href="#essencia" data-magnetic>
+              <span>Conhecer a AKROMO</span>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero__foot">
+          <a class="scroll-cue" href="#essencia">
+            <span>DESLIZE PARA FLORESCER</span>
+            <i aria-hidden="true"></i>
+          </a>
+          <span class="hero__side" aria-hidden="true">AKROMO · BEAUTY HOUSE</span>
+          <a class="hero__loc" href="https://www.instagram.com/akromo" target="_blank" rel="noopener">@akromo</a>
+        </div>
+      </div>
+
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee__track">
+          <div class="marquee__seq">
+            <span>BELEZA QUE TRANSFORMA</span><svg class="diamond" viewBox="0 0 10 10"><path d="M5 0l5 5-5 5-5-5z"/></svg>
+            <span>PODER QUE FLORESCE</span><svg class="diamond" viewBox="0 0 10 10"><path d="M5 0l5 5-5 5-5-5z"/></svg>
+            <span>BELEZA QUE TRANSFORMA</span><svg class="diamond" viewBox="0 0 10 10"><path d="M5 0l5 5-5 5-5-5z"/></svg>
+            <span>PODER QUE FLORESCE</span><svg class="diamond" viewBox="0 0 10 10"><path d="M5 0l5 5-5 5-5-5z"/></svg>
+          </div>
+          <div class="marquee__seq">
+            <span>BELEZA QUE TRANSFORMA</span><svg class="diamond" viewBox="0 0 10 10"><path d="M5 0l5 5-5 5-5-5z"/></svg>
+            <span>PODER QUE FLORESCE</span><svg class="diamond" viewBox="0 0 10 10"><path d="M5 0l5 5-5 5-5-5z"/></svg>
+            <span>BELEZA QUE TRANSFORMA</span><svg class="diamond" viewBox="0 0 10 10"><path d="M5 0l5 5-5 5-5-5z"/></svg>
+            <span>PODER QUE FLORESCE</span><svg class="diamond" viewBox="0 0 10 10"><path d="M5 0l5 5-5 5-5-5z"/></svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 01 ESSÊNCIA -->
+    <section class="section essence" id="essencia" aria-labelledby="essencia-title">
+      <div class="neon neon--b" aria-hidden="true"></div>
+      <div class="section__glow" aria-hidden="true"></div>
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow" data-reveal><span class="eyebrow__num">01</span> NOSSA ESSÊNCIA</p>
+          <h2 class="display" id="essencia-title" data-split>A beleza nasce da essência. A transformação revela a força.</h2>
+        </header>
+
+        <div class="essence__grid">
+          <div class="essence__copy">
+            <p class="lead" data-reveal>A AKROMO nasceu do encontro entre técnica, arte e a certeza de que toda mulher carrega uma força extraordinária. Somos salão e instituto: um espaço onde beleza e conhecimento se encontram para transformar vidas.</p>
+            <p data-reveal style="--d:.08s">Aqui, nenhuma mulher é convidada a se tornar outra. Ela é convidada a reconhecer — e revelar — a mulher que sempre foi.</p>
+            <p class="signature" data-reveal style="--d:.14s">— Manifesto AKROMO</p>
+
+            <dl class="stats" data-reveal style="--d:.2s">
+              <div class="stat">
+                <dt><span data-count="10">10</span><span class="stat__suffix">+</span></dt>
+                <dd>anos de excelência</dd>
+              </div>
+              <div class="stat">
+                <dt><span data-count="5000">5.000</span><span class="stat__suffix">+</span></dt>
+                <dd>mulheres transformadas</dd>
+              </div>
+              <div class="stat">
+                <dt><span data-count="300">300</span><span class="stat__suffix">+</span></dt>
+                <dd>profissionais formadas</dd>
+              </div>
+            </dl>
+          </div>
+
+          <figure class="campaign" data-reveal style="--d:.1s">
+            <div class="campaign__frame">
+              <img class="campaign__img" src="assets/logo-lockup.webp" alt="Lótus cromada e wordmark oficial AKROMO sobre pétalas violetas" width="1672" height="668" loading="lazy" decoding="async" data-parallax data-speed="0.03">
+              <span class="campaign__ticks" aria-hidden="true"></span>
+            </div>
+            <figcaption>O símbolo AKROMO — a lótus que floresce na água escura.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 HISTÓRIA -->
+    <section class="section history" id="historia" aria-labelledby="historia-title">
+      <div class="neon neon--a" aria-hidden="true"></div>
+      <div class="history__bg" aria-hidden="true"></div>
+      <div class="container">
+        <p class="eyebrow" data-reveal><span class="eyebrow__num">02</span> HISTÓRIA &amp; CONCEITO</p>
+
+        <div class="history__grid">
+          <blockquote class="pullquote" data-split id="historia-title">Da essência nasce a beleza. Da força nasce a transformação.</blockquote>
+          <div class="history__copy">
+            <p data-reveal>Como o lótus, que atravessa a água escura para florescer na luz, acreditamos que toda mulher carrega em si a força de renascer. A flor é o nosso símbolo: não a perfeição, mas o florescimento.</p>
+            <p class="history__line" data-reveal style="--d:.08s">Mesmo nas profundezas, a beleza encontra seu caminho para florescer.</p>
+          </div>
+        </div>
+
+        <ol class="principles">
+          <li class="principle" data-reveal>
+            <span class="principle__num">01</span>
+            <h3>Essência</h3>
+            <p>Toda transformação começa no que já existe em você.</p>
+          </li>
+          <li class="principle" data-reveal style="--d:.08s">
+            <span class="principle__num">02</span>
+            <h3>Força</h3>
+            <p>A beleza que nasce da confiança não pede permissão.</p>
+          </li>
+          <li class="principle" data-reveal style="--d:.16s">
+            <span class="principle__num">03</span>
+            <h3>Florescimento</h3>
+            <p>Não seguimos padrões. Revelamos essências.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 03 SERVIÇOS -->
+    <section class="section services" id="servicos" aria-labelledby="servicos-title">
+      <div class="neon neon--b" aria-hidden="true"></div>
+      <div class="container">
+        <header class="section-head section-head--split">
+          <div>
+            <p class="eyebrow" data-reveal><span class="eyebrow__num">03</span> SERVIÇOS</p>
+            <h2 class="display" id="servicos-title" data-split>Cada detalhe, uma nova expressão de você.</h2>
+          </div>
+          <p class="section-head__note" data-reveal style="--d:.08s">Transformamos beleza em experiência. Cuidado em arte.</p>
+        </header>
+
+        <div class="services__grid">
+          <article class="service-card" data-reveal>
+            <div class="service-card__media">
+              <img src="assets/bg-petals.webp" alt="" width="543" height="456" loading="lazy" decoding="async">
+              <span class="service-card__num">01</span>
+            </div>
+            <div class="service-card__body">
+              <span class="service-card__icon" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24"><circle cx="6" cy="6" r="2.2"/><circle cx="6" cy="18" r="2.2"/><path d="M8 7.4 19 17M8 16.6 19 7"/></svg>
+              </span>
+              <h3>Cabelo &amp; Corte Autoral</h3>
+              <p>Cortes desenhados para a sua estrutura, o seu movimento e a sua personalidade.</p>
+              <a class="link-arrow" href="#agendamento">Agendar este ritual <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            </div>
+          </article>
+
+          <article class="service-card" data-reveal style="--d:.06s">
+            <div class="service-card__media">
+              <img src="assets/bg-veil.webp" alt="" width="543" height="456" loading="lazy" decoding="async">
+              <span class="service-card__num">02</span>
+            </div>
+            <div class="service-card__body">
+              <span class="service-card__icon" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24"><path d="M12 3s6 6.2 6 10a6 6 0 0 1-12 0c0-3.8 6-10 6-10Z"/><path d="M9 14a3 3 0 0 0 3 3"/></svg>
+              </span>
+              <h3>Coloração &amp; Iluminação</h3>
+              <p>Loiros, morenos e cores autorais com precisão técnica e resultado natural.</p>
+              <a class="link-arrow" href="#agendamento">Agendar este ritual <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            </div>
+          </article>
+
+          <article class="service-card" data-reveal style="--d:.12s">
+            <div class="service-card__media">
+              <img src="assets/bg-ribbons.webp" alt="" width="543" height="456" loading="lazy" decoding="async">
+              <span class="service-card__num">03</span>
+            </div>
+            <div class="service-card__body">
+              <span class="service-card__icon" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24"><path d="M5 19C5 12 10 6 19 5c0 9-6 14-13 14Z"/><path d="M5 19c2-4 5-7 9-9"/><path d="M17 3l.8 2.2L20 6l-2.2.8L17 9l-.8-2.2L14 6l2.2-.8Z"/></svg>
+              </span>
+              <h3>Tratamentos Capilares</h3>
+              <p>Reconstrução, hidratação profunda e brilho espelhado para fios saudáveis.</p>
+              <a class="link-arrow" href="#agendamento">Agendar este ritual <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            </div>
+          </article>
+
+          <article class="service-card" data-reveal>
+            <div class="service-card__media">
+              <img src="assets/bg-lotus.webp" alt="" width="543" height="456" loading="lazy" decoding="async">
+              <span class="service-card__num">04</span>
+            </div>
+            <div class="service-card__body">
+              <span class="service-card__icon" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24"><path d="m15 3 6 6-9.5 9.5a3 3 0 0 1-4.2 0l-1.8-1.8a3 3 0 0 1 0-4.2Z"/><path d="m12 6 6 6"/></svg>
+              </span>
+              <h3>Maquiagem de Autor</h3>
+              <p>Make sofisticada para revelar a sua essência — não para escondê-la.</p>
+              <a class="link-arrow" href="#agendamento">Agendar este ritual <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            </div>
+          </article>
+
+          <article class="service-card" data-reveal style="--d:.06s">
+            <div class="service-card__media">
+              <img src="assets/bg-minimal.webp" alt="" width="543" height="456" loading="lazy" decoding="async">
+              <span class="service-card__num">05</span>
+            </div>
+            <div class="service-card__body">
+              <span class="service-card__icon" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24"><path d="M12 3l3 6-3 12-3-12Z"/><path d="M9 9h6"/></svg>
+              </span>
+              <h3>Nail Design</h3>
+              <p>Unhas minimalistas e impecáveis, do clássico ao contemporâneo.</p>
+              <a class="link-arrow" href="#agendamento">Agendar este ritual <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            </div>
+          </article>
+
+          <article class="service-card" data-reveal style="--d:.12s">
+            <div class="service-card__media">
+              <img src="assets/bg-water.webp" alt="" width="543" height="456" loading="lazy" decoding="async">
+              <span class="service-card__num">06</span>
+            </div>
+            <div class="service-card__body">
+              <span class="service-card__icon" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="7"/><path d="M8.5 10.5c1-1 2-1 3 0M12.5 10.5c1-1 2-1 3 0M9 15c2 1.5 4 1.5 6 0"/></svg>
+              </span>
+              <h3>Estética &amp; Skincare</h3>
+              <p>Rituais faciais e corporais de alta performance para a sua pele.</p>
+              <a class="link-arrow" href="#agendamento">Agendar este ritual <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- MANIFESTO -->
+    <section class="manifesto" aria-labelledby="manifesto-title">
+      <div class="manifesto__bg" aria-hidden="true"></div>
+      <div class="petals" id="petalsManifesto" aria-hidden="true"></div>
+      <canvas class="dust" id="dustManifesto" aria-hidden="true"></canvas>
+      <div class="container manifesto__inner">
+        <p class="eyebrow eyebrow--light" data-reveal><span class="eyebrow__num">MANIFESTO</span> EMPODERAMENTO</p>
+        <blockquote class="manifesto__quote" data-reveal style="--d:.06s" id="manifesto-title">
+          Você não precisa se tornar outra mulher. Precisa reconhecer a força da mulher que já é.
+        </blockquote>
+        <p class="manifesto__sign" data-reveal style="--d:.12s">— Manifesto AKROMO</p>
+        <p class="manifesto__line" data-reveal style="--d:.18s">A beleza é sua. O poder também.</p>
+      </div>
+    </section>
+
+    <!-- 04 INSTITUTO -->
+    <section class="section institute" id="instituto" aria-labelledby="instituto-title">
+      <div class="neon neon--a" aria-hidden="true"></div>
+      <div class="container">
+        <div class="institute__grid">
+          <div class="institute__copy">
+            <p class="eyebrow" data-reveal><span class="eyebrow__num">04</span> INSTITUTO DE BELEZA</p>
+            <h2 class="display" id="instituto-title" data-split>Conhecimento que transforma talentos em protagonistas.</h2>
+            <p class="lead" data-reveal style="--d:.08s">Não formamos apenas profissionais. Despertamos talentos, construímos independência e transformamos futuros.</p>
+
+            <ul class="institute__features">
+              <li data-reveal><span class="feature__num">01</span><strong>Metodologia autoral</strong><span>Técnica e sensibilidade em cada etapa.</span></li>
+              <li data-reveal style="--d:.06s"><span class="feature__num">02</span><strong>Turmas reduzidas</strong><span>Atenção próxima, aprendizado real.</span></li>
+              <li data-reveal style="--d:.12s"><span class="feature__num">03</span><strong>Certificação</strong><span>Reconhecimento para o seu próximo passo.</span></li>
+              <li data-reveal style="--d:.18s"><span class="feature__num">04</span><strong>Estrutura de salão real</strong><span>Prática no ambiente de trabalho.</span></li>
+            </ul>
+
+            <a class="btn btn--ghost" href="#cursos" data-magnetic>
+              <span>Conhecer os cursos</span>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+
+          <figure class="institute__art" data-reveal style="--d:.1s" data-parallax data-speed="0.03">
+            <img src="assets/bg-lotus.webp" alt="Lótus metálica cromada sobre água escura com reflexos violetas" width="543" height="456" loading="lazy" decoding="async">
+            <figcaption><span>INSTITUTO AKROMO</span><small>Formação que floresce carreiras.</small></figcaption>
+            <span class="institute__ticks" aria-hidden="true"></span>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 CURSOS -->
+    <section class="section courses" id="cursos" aria-labelledby="cursos-title">
+      <div class="neon neon--b" aria-hidden="true"></div>
+      <div class="courses__bg" aria-hidden="true"></div>
+      <div class="container">
+        <header class="section-head section-head--split">
+          <div>
+            <p class="eyebrow" data-reveal><span class="eyebrow__num">05</span> CURSOS &amp; FORMAÇÃO</p>
+            <h2 class="display" id="cursos-title" data-split>Seu talento é o começo. Seu conhecimento é o poder de transformar seu destino.</h2>
+          </div>
+          <p class="section-head__note" data-reveal style="--d:.08s">Turmas reduzidas · Certificação · Acompanhamento individual.</p>
+        </header>
+
+        <div class="courses__grid">
+          <article class="course-card" data-reveal>
+            <div class="course-card__top"><span class="tag">FORMAÇÃO</span><span class="course-card__num">01</span></div>
+            <h3>Formação em Cabeleireiro Profissional</h3>
+            <p class="course-card__meta">12 meses · Presencial · Certificado</p>
+            <p>Do primeiro corte à construção de uma carreira autoral.</p>
+            <button class="link-arrow" type="button" data-course="Formação em Cabeleireiro Profissional">Quero me inscrever <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          </article>
+
+          <article class="course-card" data-reveal style="--d:.06s">
+            <div class="course-card__top"><span class="tag">APRIMORAMENTO</span><span class="course-card__num">02</span></div>
+            <h3>Colorimetria &amp; Loiros de Alta Performance</h3>
+            <p class="course-card__meta">6 meses · Avançado</p>
+            <p>Técnica, segurança e precisão para transformar qualquer cor.</p>
+            <button class="link-arrow" type="button" data-course="Colorimetria &amp; Loiros de Alta Performance">Quero me inscrever <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          </article>
+
+          <article class="course-card" data-reveal style="--d:.12s">
+            <div class="course-card__top"><span class="tag">FORMAÇÃO</span><span class="course-card__num">03</span></div>
+            <h3>Maquiagem Profissional</h3>
+            <p class="course-card__meta">4 meses · Certificado</p>
+            <p>Beleza editorial, noivas e backstage com assinatura própria.</p>
+            <button class="link-arrow" type="button" data-course="Maquiagem Profissional">Quero me inscrever <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          </article>
+
+          <article class="course-card" data-reveal>
+            <div class="course-card__top"><span class="tag">PRÁTICO</span><span class="course-card__num">04</span></div>
+            <h3>Design de Sobrancelhas &amp; Lash</h3>
+            <p class="course-card__meta">3 meses · Prático</p>
+            <p>Precisão milimétrica e olhar autoral.</p>
+            <button class="link-arrow" type="button" data-course="Design de Sobrancelhas &amp; Lash">Quero me inscrever <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          </article>
+
+          <article class="course-card" data-reveal style="--d:.06s">
+            <div class="course-card__top"><span class="tag">FORMAÇÃO</span><span class="course-card__num">05</span></div>
+            <h3>Nail Designer</h3>
+            <p class="course-card__meta">3 meses · Certificado</p>
+            <p>Da estrutura à arte: unhas impecáveis e duradouras.</p>
+            <button class="link-arrow" type="button" data-course="Nail Designer">Quero me inscrever <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          </article>
+
+          <article class="course-card" data-reveal style="--d:.12s">
+            <div class="course-card__top"><span class="tag">APRIMORAMENTO</span><span class="course-card__num">06</span></div>
+            <h3>Estética Facial &amp; Skincare</h3>
+            <p class="course-card__meta">5 meses · Avançado</p>
+            <p>Protocolos, ativos e rituais de alta performance.</p>
+            <button class="link-arrow" type="button" data-course="Estética Facial &amp; Skincare">Quero me inscrever <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 GALERIA -->
+    <section class="section gallery" id="galeria" aria-labelledby="galeria-title">
+      <div class="neon neon--a" aria-hidden="true"></div>
+      <div class="neon-dots" aria-hidden="true"></div>
+      <div class="container">
+        <header class="section-head section-head--split">
+          <div>
+            <p class="eyebrow" data-reveal><span class="eyebrow__num">06</span> RESULTADOS</p>
+            <h2 class="display" id="galeria-title" data-split>Aqui, cada detalhe importa.</h2>
+          </div>
+          <p class="section-head__note" data-reveal style="--d:.08s">Porque você merece ser extraordinária em cada experiência.</p>
+        </header>
+
+        <div class="gallery__grid">
+          <article class="art-tile art-tile--wide" data-mosaic data-cursor-label="Trocar" data-reveal>
+            <figure>
+              <button class="art-tile__swap" type="button" aria-pressed="false" aria-label="Trocar imagem de Loiros de Alta Performance">
+                <span class="art-tile__frame">
+                  <img class="art-tile__img" src="assets/bg-ribbons.webp" alt="" width="544" height="456" loading="lazy" decoding="async">
+                  <img class="art-tile__alt" src="assets/bg-petals.webp" alt="" aria-hidden="true" width="543" height="456" loading="lazy" decoding="async">
+                  <canvas class="art-tile__canvas" aria-hidden="true"></canvas>
+                  <span class="art-tile__grid" aria-hidden="true"></span>
+                </span>
+              </button>
+              <span class="art-tile__badge">01</span>
+              <a class="art-tile__link" href="https://www.instagram.com/akromo" target="_blank" rel="noopener" aria-label="Ver Loiros de Alta Performance no Instagram">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M17 7H8M17 7v9"/></svg>
+              </a>
+              <span class="art-tile__hint" aria-hidden="true">Trocar</span>
+              <figcaption><span>Loiros de Alta Performance</span><small>Coloração &amp; Iluminação</small></figcaption>
+            </figure>
+          </article>
+
+          <article class="art-tile art-tile--tall" data-mosaic data-cursor-label="Trocar" data-reveal style="--d:.06s">
+            <figure>
+              <button class="art-tile__swap" type="button" aria-pressed="false" aria-label="Trocar imagem de Cortes Autorais">
+                <span class="art-tile__frame">
+                  <img class="art-tile__img" src="assets/bg-petals.webp" alt="" width="543" height="456" loading="lazy" decoding="async">
+                  <img class="art-tile__alt" src="assets/bg-veil.webp" alt="" aria-hidden="true" width="543" height="456" loading="lazy" decoding="async">
+                  <canvas class="art-tile__canvas" aria-hidden="true"></canvas>
+                  <span class="art-tile__grid" aria-hidden="true"></span>
+                </span>
+              </button>
+              <span class="art-tile__badge">02</span>
+              <a class="art-tile__link" href="https://www.instagram.com/akromo" target="_blank" rel="noopener" aria-label="Ver Cortes Autorais no Instagram">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M17 7H8M17 7v9"/></svg>
+              </a>
+              <span class="art-tile__hint" aria-hidden="true">Trocar</span>
+              <figcaption><span>Cortes Autorais</span><small>Cabelo &amp; Corte</small></figcaption>
+            </figure>
+          </article>
+
+          <article class="art-tile art-tile--tall" data-mosaic data-cursor-label="Trocar" data-reveal>
+            <figure>
+              <button class="art-tile__swap" type="button" aria-pressed="false" aria-label="Trocar imagem de Maquiagem de Autor">
+                <span class="art-tile__frame">
+                  <img class="art-tile__img" src="assets/bg-veil.webp" alt="" width="543" height="456" loading="lazy" decoding="async">
+                  <img class="art-tile__alt" src="assets/bg-lotus.webp" alt="" aria-hidden="true" width="543" height="456" loading="lazy" decoding="async">
+                  <canvas class="art-tile__canvas" aria-hidden="true"></canvas>
+                  <span class="art-tile__grid" aria-hidden="true"></span>
+                </span>
+              </button>
+              <span class="art-tile__badge">03</span>
+              <a class="art-tile__link" href="https://www.instagram.com/akromo" target="_blank" rel="noopener" aria-label="Ver Maquiagem de Autor no Instagram">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M17 7H8M17 7v9"/></svg>
+              </a>
+              <span class="art-tile__hint" aria-hidden="true">Trocar</span>
+              <figcaption><span>Maquiagem de Autor</span><small>Beleza &amp; Assinatura</small></figcaption>
+            </figure>
+          </article>
+
+          <article class="art-tile art-tile--wide" data-mosaic data-cursor-label="Trocar" data-reveal style="--d:.06s">
+            <figure>
+              <button class="art-tile__swap" type="button" aria-pressed="false" aria-label="Trocar imagem de Nail Design">
+                <span class="art-tile__frame">
+                  <img class="art-tile__img" src="assets/bg-lotus.webp" alt="" width="543" height="456" loading="lazy" decoding="async">
+                  <img class="art-tile__alt" src="assets/bg-ribbons.webp" alt="" aria-hidden="true" width="544" height="456" loading="lazy" decoding="async">
+                  <canvas class="art-tile__canvas" aria-hidden="true"></canvas>
+                  <span class="art-tile__grid" aria-hidden="true"></span>
+                </span>
+              </button>
+              <span class="art-tile__badge">04</span>
+              <a class="art-tile__link" href="https://www.instagram.com/akromo" target="_blank" rel="noopener" aria-label="Ver Nail Design no Instagram">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M17 7H8M17 7v9"/></svg>
+              </a>
+              <span class="art-tile__hint" aria-hidden="true">Trocar</span>
+              <figcaption><span>Nail Design</span><small>Precisão &amp; Detalhe</small></figcaption>
+            </figure>
+          </article>
+
+          <article class="art-tile art-tile--half" data-mosaic data-cursor-label="Trocar" data-reveal>
+            <figure>
+              <button class="art-tile__swap" type="button" aria-pressed="false" aria-label="Trocar imagem de Estética Facial">
+                <span class="art-tile__frame">
+                  <img class="art-tile__img" src="assets/bg-minimal.webp" alt="" width="543" height="456" loading="lazy" decoding="async">
+                  <img class="art-tile__alt" src="assets/bg-water.webp" alt="" aria-hidden="true" width="544" height="456" loading="lazy" decoding="async">
+                  <canvas class="art-tile__canvas" aria-hidden="true"></canvas>
+                  <span class="art-tile__grid" aria-hidden="true"></span>
+                </span>
+              </button>
+              <span class="art-tile__badge">05</span>
+              <a class="art-tile__link" href="https://www.instagram.com/akromo" target="_blank" rel="noopener" aria-label="Ver Estética Facial no Instagram">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M17 7H8M17 7v9"/></svg>
+              </a>
+              <span class="art-tile__hint" aria-hidden="true">Trocar</span>
+              <figcaption><span>Estética Facial</span><small>Pele &amp; Ritual</small></figcaption>
+            </figure>
+          </article>
+
+          <article class="art-tile art-tile--half" data-mosaic data-cursor-label="Trocar" data-reveal style="--d:.06s">
+            <figure>
+              <button class="art-tile__swap" type="button" aria-pressed="false" aria-label="Trocar imagem de Noivas e Ocasiões">
+                <span class="art-tile__frame">
+                  <img class="art-tile__img" src="assets/bg-water.webp" alt="" width="544" height="456" loading="lazy" decoding="async">
+                  <img class="art-tile__alt" src="assets/bg-minimal.webp" alt="" aria-hidden="true" width="543" height="456" loading="lazy" decoding="async">
+                  <canvas class="art-tile__canvas" aria-hidden="true"></canvas>
+                  <span class="art-tile__grid" aria-hidden="true"></span>
+                </span>
+              </button>
+              <span class="art-tile__badge">06</span>
+              <a class="art-tile__link" href="https://www.instagram.com/akromo" target="_blank" rel="noopener" aria-label="Ver Noivas e Ocasiões no Instagram">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M17 7H8M17 7v9"/></svg>
+              </a>
+              <span class="art-tile__hint" aria-hidden="true">Trocar</span>
+              <figcaption><span>Noivas &amp; Ocasiões</span><small>Momentos Inesquecíveis</small></figcaption>
+            </figure>
+          </article>
+        </div>
+
+        <div class="gallery__foot" data-reveal>
+          <span class="gallery__note">Uma seleção do universo AKROMO.</span>
+          <a class="link-arrow" href="https://www.instagram.com/akromo" target="_blank" rel="noopener">Ver mais no Instagram <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M17 7H8M17 7v9"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 07 DEPOIMENTOS -->
+    <section class="section testimonials-section" id="depoimentos" aria-labelledby="depoimentos-title">
+      <div class="neon neon--b" aria-hidden="true"></div>
+      <div class="container">
+        <header class="section-head section-head--split">
+          <div>
+            <p class="eyebrow" data-reveal><span class="eyebrow__num">07</span> VOZES</p>
+            <h2 class="display" id="depoimentos-title" data-split>Elas floresceram.</h2>
+          </div>
+          <div class="testimonials__nav" data-reveal style="--d:.08s">
+            <button class="round-btn" type="button" id="testimonialPrev" aria-label="Depoimento anterior">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+            </button>
+            <button class="round-btn" type="button" id="testimonialNext" aria-label="Próximo depoimento">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </button>
+          </div>
+        </header>
+
+        <div class="testimonials" data-reveal>
+          <div class="testimonials__track" id="testimonialTrack" tabindex="0" aria-label="Depoimentos de clientes e alunas">
+            <article class="testimonial">
+              <span class="testimonial__mark" aria-hidden="true">“</span>
+              <div class="testimonial__stars" aria-hidden="true">
+                <svg class="diamond" viewBox="0 0 10 10"><path d="M5 0l5 5-5 5-5-5z"/></svg><svg class="diamond" viewBox="0 0 10 10"><path d="M5 0l5 5-5 5-5-5z"/></svg><svg class="diamond" viewBox="0 0 10 10"><path d="M5 0l5 5-5 5-5-5z"/></svg><svg class="diamond" viewBox="0 0 10 10"><path d="M5 0l5 5-5 5-5-5z"/></svg><svg class="diamond" viewBox="0 0 10 10"><path d="M5 0l5 5-5 5-5-5z"/></svg>
+              </div>
+              <blockquote>Saí do AKROMO não com um novo cabelo, mas com uma nova forma de me olhar.</blockquote>
+              <footer><span class="testimonial__avatar">CR</span><div><strong>Camila R.</strong><span>cliente</span></div></footer>
+            </article>
+
+            <article class="testimonial">
+              <span class="testimonial__mark" aria-hidden="true">“</span>
+              <div class="testimonial__stars" aria-hidden="true">
+                <svg class="diamond" viewBox="0 0 10 10"><path d="M5 0l5 5-5 5-5-5z"/></svg><svg class="diamond" viewBox="0 0 10 10"><path d="M5 0l5 5-5 5-5-5z"/></svg><svg class="diamond" viewBox="0 0 10 10"><path d="M5 0l5 5-5 5-5-5z"/></svg><svg class="diamond" viewBox="0 0 10 10"><path d="M5 0l5 5-5 5-5-5z"/></svg><svg class="diamond" viewBox="0 0 10 10"><path d="M5 0l5 5-5 5-5-5z"/></svg>
+              </div>
+              <blockquote>O cuidado é tão preciso que parece um ritual. Cada detalhe foi pensado para mim.</blockquote>
+              <footer><span class="testimonial__avatar">BA</span><div><strong>Beatriz A.</strong><span>cliente</span></div></footer>
+            </article>
+
+            <article class="testimonial">
+              <span class="testimonial__mark" aria-hidden="true">“</span>
+              <div class="testimonial__stars" aria-hidden="true">
+                <svg class="diamond" viewBox="0 0 10 10"><path d="M5 0l5 5-5 5-5-5z"/></svg><svg class="diamond" viewBox="0 0 10 10"><path d="M5 0l5 5-5 5-5-5z"/></svg><svg class="diamond" viewBox="0 0 10 10"><path d="M5 0l5 5-5 5-5-5z"/></svg><svg class="diamond" viewBox="0 0 10 10"><path d="M5 0l5 5-5 5-5-5z"/></svg><svg class="diamond" viewBox="0 0 10 10"><path d="M5 0l5 5-5 5-5-5z"/></svg>
+              </div>
+              <blockquote>O curso mudou minha relação com a profissão. Hoje eu assino cada trabalho com orgulho.</blockquote>
+              <footer><span class="testimonial__avatar">LM</span><div><strong>Larissa M.</strong><span>aluna do Instituto</span></div></footer>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 08 AGENDAMENTO -->
+    <section class="section booking" id="agendamento" aria-labelledby="agendamento-title">
+      <div class="neon neon--a" aria-hidden="true"></div>
+      <div class="booking__bg" aria-hidden="true"></div>
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow" data-reveal><span class="eyebrow__num">08</span> AGENDAMENTO</p>
+          <h2 class="display" id="agendamento-title" data-split>Sua próxima transformação começa com uma escolha.</h2>
+        </header>
+
+        <div class="booking__grid">
+          <form class="booking-form" id="bookingForm" novalidate>
+            <div class="field">
+              <label for="nome">Nome completo <em>*</em></label>
+              <input id="nome" name="nome" type="text" autocomplete="name" required placeholder="Como podemos te chamar?">
+            </div>
+
+            <div class="field">
+              <label for="whatsapp">WhatsApp <em>*</em></label>
+              <input id="whatsapp" name="whatsapp" type="tel" inputmode="tel" autocomplete="tel" required placeholder="(11) 90000-0000">
+            </div>
+
+            <div class="field field--full">
+              <label for="servico">Serviço ou curso de interesse <em>*</em></label>
+              <select id="servico" name="servico" required>
+                <option value="" disabled selected>Selecione uma opção</option>
+                <optgroup label="Serviços">
+                  <option value="Cabelo &amp; Corte Autoral">Cabelo &amp; Corte Autoral</option>
+                  <option value="Coloração &amp; Iluminação">Coloração &amp; Iluminação</option>
+                  <option value="Tratamentos Capilares">Tratamentos Capilares</option>
+                  <option value="Maquiagem de Autor">Maquiagem de Autor</option>
+                  <option value="Nail Design">Nail Design</option>
+                  <option value="Estética &amp; Skincare">Estética &amp; Skincare</option>
+                </optgroup>
+                <optgroup label="Cursos">
+                  <option value="Formação em Cabeleireiro Profissional">Formação em Cabeleireiro Profissional</option>
+                  <option value="Colorimetria &amp; Loiros de Alta Performance">Colorimetria &amp; Loiros de Alta Performance</option>
+                  <option value="Maquiagem Profissional">Maquiagem Profissional</option>
+                  <option value="Design de Sobrancelhas &amp; Lash">Design de Sobrancelhas &amp; Lash</option>
+                  <option value="Nail Designer">Nail Designer</option>
+                  <option value="Estética Facial &amp; Skincare">Estética Facial &amp; Skincare</option>
+                </optgroup>
+                <option value="Outro">Outro</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="data">Data desejada</label>
+              <input id="data" name="data" type="date">
+            </div>
+
+            <div class="field field--full">
+              <label for="mensagem">Mensagem</label>
+              <textarea id="mensagem" name="mensagem" rows="4" placeholder="Conte um pouco sobre o que você deseja."></textarea>
+            </div>
+
+            <div class="booking-form__foot field--full">
+              <button class="btn btn--primary" type="submit" data-magnetic>
+                <span>Quero agendar</span>
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M17 7H8M17 7v9"/></svg>
+              </button>
+              <p class="booking-form__note" id="bookingNote">Ao enviar, você será direcionada ao WhatsApp da AKROMO.</p>
+            </div>
+
+            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+          </form>
+
+          <aside class="booking-info" aria-label="Informações de contato">
+            <div class="booking-info__panel">
+              <p class="eyebrow eyebrow--light"><span class="eyebrow__num">ATENDIMENTO</span> POR HORA MARCADA</p>
+              <address>
+                Av. Paulista, 1000<br>
+                Bela Vista — São Paulo · SP
+              </address>
+
+              <dl class="hours">
+                <div><dt>Ter — Sex</dt><dd>9h às 20h</dd></div>
+                <div><dt>Sábado</dt><dd>9h às 18h</dd></div>
+                <div><dt>Domingo</dt><dd>Fechado</dd></div>
+              </dl>
+
+              <div class="booking-info__links">
+                <a href="https://wa.me/5511999999999" target="_blank" rel="noopener" data-wa>
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 11.6a8.4 8.4 0 0 1-12.4 7.4L4 20l1.1-4a8.4 8.4 0 1 1 15.4-4.4Z"/><path d="M9 8.5c.4 2.6 2 4.2 4.6 4.6l1-1.3 1.8.7c-.2 1.1-.9 1.8-2 2-3.2-.3-5.6-2.7-5.9-5.9.2-1.1.9-1.8 2-2l.7 1.8L9 8.5Z"/></svg>
+                  <span data-wa-display>(11) 99999-9999</span>
+                </a>
+                <a href="mailto:contato@akromo.com.br">
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg>
+                  contato@akromo.com.br
+                </a>
+                <a href="https://www.instagram.com/akromo" target="_blank" rel="noopener">
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor" stroke="none"/></svg>
+                  @akromo
+                </a>
+              </div>
+            </div>
+            <p class="booking-info__micro">“Sua próxima transformação começa com uma escolha.”</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contato">
+    <div class="neon neon--b" aria-hidden="true"></div>
+    <div class="footer__bg" aria-hidden="true"></div>
+    <div class="petals" id="petalsFooter" aria-hidden="true"></div>
+    <div class="footer__inner container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <a class="brand" href="#inicio" aria-label="AKROMO — voltar ao início">
+            <img class="brand__mark" src="assets/logo-lotus-alpha.webp" alt="" width="484" height="376" loading="lazy" decoding="async">
+            <span class="brand__text">AKROMO<small>SALÃO &amp; INSTITUTO</small></span>
+          </a>
+          <p class="footer__slogan">Floresça sem limites.<br>Transforme sem medo.<br>Seja inesquecível.</p>
+        </div>
+
+        <nav class="footer__col" aria-label="Navegação do rodapé">
+          <h3>Navegação</h3>
+          <a href="#essencia">Essência</a>
+          <a href="#servicos">Serviços</a>
+          <a href="#instituto">Instituto</a>
+          <a href="#cursos">Cursos</a>
+          <a href="#galeria">Galeria</a>
+          <a href="#depoimentos">Depoimentos</a>
+        </nav>
+
+        <nav class="footer__col" aria-label="Serviços">
+          <h3>Serviços</h3>
+          <a href="#servicos">Cabelo &amp; Corte</a>
+          <a href="#servicos">Coloração</a>
+          <a href="#servicos">Tratamentos</a>
+          <a href="#servicos">Maquiagem</a>
+          <a href="#servicos">Nail Design</a>
+          <a href="#servicos">Estética</a>
+        </nav>
+
+        <div class="footer__col">
+          <h3>Contato</h3>
+          <a href="https://wa.me/5511999999999" target="_blank" rel="noopener" data-wa><span data-wa-display>(11) 99999-9999</span></a>
+          <a href="mailto:contato@akromo.com.br">contato@akromo.com.br</a>
+          <a href="https://www.instagram.com/akromo" target="_blank" rel="noopener">@akromo</a>
+          <p class="footer__address">Av. Paulista, 1000 — Bela Vista<br>São Paulo · SP</p>
+        </div>
+      </div>
+
+      <div class="footer__wordmark" aria-hidden="true">
+        <img class="footer__wordmark-img" src="assets/logo-wordmark-alpha.webp" alt="" width="1220" height="247" loading="lazy" decoding="async">
+        <img class="footer__wordmark-img footer__wordmark-img--mirror" src="assets/logo-wordmark-alpha.webp" alt="" width="1220" height="247" loading="lazy" decoding="async">
+      </div>
+
+      <div class="footer__bottom">
+        <p>© 2026 AKROMO — Salão de Beleza &amp; Instituto. Todos os direitos reservados.</p>
+        <a href="mailto:contato@akromo.com.br?subject=Pol%C3%ADtica%20de%20Privacidade">Política de Privacidade</a>
+        <button class="footer__top-btn" type="button" id="backToTop">
+          Voltar ao topo
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <div class="mobile-cta" id="mobileCta" aria-label="Ações rápidas">
+    <a class="btn btn--primary btn--sm" href="#agendamento">Agendar</a>
+    <a class="btn btn--ghost btn--sm" href="https://wa.me/5511999999999" target="_blank" rel="noopener" data-wa>WhatsApp</a>
+  </div>
+
+  <script src="js/vendor/lenis.min.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
