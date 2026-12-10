@@ -132,43 +132,6 @@
   margin-top: 1.8rem;
 }
 
-.stats {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 1.2rem;
-  margin-top: clamp(2.2rem, 4vw, 3.2rem);
-  padding-top: 1.8rem;
-  border-top: 1px solid var(--border-soft);
-}
-
-.stat dt {
-  display: flex;
-  align-items: baseline;
-  font-family: var(--font-display);
-  font-size: clamp(2rem, 3.4vw, 3rem);
-  font-weight: 300;
-  line-height: 1;
-  color: var(--c-100);
-  letter-spacing: -0.03em;
-  font-variant-numeric: lining-nums tabular-nums;
-  font-feature-settings: "lnum" 1, "tnum" 1;
-}
-
-.stat dt .stat__suffix {
-  color: var(--c-500);
-  font-size: 0.55em;
-  margin-left: 0.1em;
-}
-
-.stat dd {
-  margin: 0.55rem 0 0;
-  font-size: 0.62rem;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  color: rgba(var(--c-300-rgb), 0.62);
-  line-height: 1.5;
-}
-
 .campaign {
   position: relative;
 }
@@ -1405,6 +1368,18 @@ html:not(.js) .art-tile:focus-within .art-tile__alt {
   color: var(--c-100);
 }
 
+.booking-info address a {
+  color: inherit;
+  text-decoration: none;
+  border-bottom: 1px solid var(--border-faint);
+  transition: border-color 0.3s var(--ease), color 0.3s var(--ease);
+}
+
+.booking-info address a:hover {
+  color: var(--c-300);
+  border-bottom-color: var(--c-500);
+}
+
 .hours {
   border-top: 1px solid var(--border-faint);
   margin-bottom: 1.6rem;
@@ -1708,14 +1683,6 @@ html:not(.js) .art-tile:focus-within .art-tile__alt {
 }
 
 @media (max-width: 680px) {
-  .stats {
-    gap: 0.8rem;
-  }
-
-  .stat dd {
-    font-size: 0.54rem;
-  }
-
   .campaign figcaption {
     flex-direction: column;
     gap: 0.2rem;
@@ -1790,14 +1757,6 @@ html:not(.js) .art-tile:focus-within .art-tile__alt {
 }
 
 @media (max-width: 420px) {
-  .stat dt {
-    font-size: 1.7rem;
-  }
-
-  .stat dd {
-    letter-spacing: 0.1em;
-  }
-
   .testimonial {
     flex-basis: 82vw;
     padding: 1.4rem;
