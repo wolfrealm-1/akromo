@@ -49,7 +49,6 @@ html.js [data-split].is-visible .split__inner {
 /* ---------- Hero intro ---------- */
 html.js .hero__meta,
 html.js .hero__eyebrow,
-html.js .hero__lotus,
 html.js .hero__title,
 html.js .hero__brandline,
 html.js .hero__sub,
@@ -65,10 +64,6 @@ html.js.is-loaded .hero__meta {
 
 html.js.is-loaded .hero__eyebrow {
   animation: hero-fade 1s 0.2s var(--ease) forwards;
-}
-
-html.js.is-loaded .hero__lotus {
-  animation: hero-fade 1.2s 0.3s var(--ease) forwards;
 }
 
 html.js.is-loaded .hero__title {
@@ -160,7 +155,6 @@ body.menu-open {
 
   html.js .hero__meta,
   html.js .hero__eyebrow,
-  html.js .hero__lotus,
   html.js .hero__title,
   html.js .hero__brandline,
   html.js .hero__sub,

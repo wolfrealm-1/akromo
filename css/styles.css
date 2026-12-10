@@ -1151,23 +1151,15 @@ body.menu-open {
   background: rgba(var(--c-300-rgb), 0.35);
 }
 
-.hero__lotus {
-  width: clamp(58px, 8vw, 104px);
-  margin-top: 0.2rem;
-  mix-blend-mode: screen;
-  filter: drop-shadow(0 0 26px rgba(var(--c-500-rgb), 0.55));
-  animation: lotus-float 7s ease-in-out infinite;
-}
-
-@keyframes lotus-float {
-  0%, 100% { transform: translateY(0); }
-  50% { transform: translateY(-8px); }
-}
-
 .hero__title {
   width: min(92vw, 880px);
   margin: 0.2rem 0 0;
   line-height: 0;
+}
+
+.hero__title--lockup {
+  width: min(90vw, 660px);
+  margin-top: 0.9rem;
 }
 
 .hero__title img {
@@ -1562,7 +1554,6 @@ body.menu-open {
 
   .hero__glow,
   .hero__orb,
-  .hero__lotus,
   .preloader__mark,
   .neon,
   .neon-dots,
