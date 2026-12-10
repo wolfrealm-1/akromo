@@ -1560,7 +1560,7 @@ html:not(.js) .art-tile:focus-within .art-tile__alt {
 .footer__wordmark {
   position: relative;
   display: flex;
-  flex-direction: column;
+  justify-content: center;
   line-height: 0;
   overflow: hidden;
   border-top: 1px solid var(--border-faint);
@@ -1569,18 +1569,11 @@ html:not(.js) .art-tile:focus-within .art-tile__alt {
 
 .footer__wordmark-img {
   width: 100%;
+  max-width: min(78%, 620px);
   height: auto;
   mix-blend-mode: screen;
   opacity: 0.94;
   filter: drop-shadow(0 0 30px rgba(var(--c-500-rgb), 0.35));
-}
-
-.footer__wordmark-img--mirror {
-  transform: scaleY(-1);
-  opacity: 0.1;
-  margin-top: -0.5px;
-  mask-image: linear-gradient(180deg, #000, transparent 85%);
-  -webkit-mask-image: linear-gradient(180deg, #000, transparent 85%);
 }
 
 .footer__bottom {
