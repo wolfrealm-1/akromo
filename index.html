@@ -27,6 +27,9 @@
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 
 
+  <link rel="preload" href="assets/fonts/cormorant-garamond-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/jost-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" as="image" href="assets/hero-akromo-lockup.webp" imagesrcset="assets/hero-akromo-lockup-700.webp 700w, assets/hero-akromo-lockup.webp 1100w" imagesizes="(min-width: 734px) 660px, 90vw" fetchpriority="high">
   <link rel="stylesheet" href="css/fonts.css">
   <link rel="stylesheet" href="css/vendor/lenis.css">
   <link rel="stylesheet" href="css/styles.css">
@@ -72,7 +75,7 @@
 
   <div class="preloader" id="preloader" aria-hidden="true">
     <div class="preloader__inner">
-      <img class="preloader__mark" src="assets/simbolo-lotus-alpha.webp" alt="" width="900" height="567" decoding="async">
+      <img class="preloader__mark" src="assets/simbolo-lotus-alpha.webp" alt="" width="360" height="227" decoding="async">
       <p class="preloader__word">AKROMO</p>
     </div>
     <div class="preloader__meta">
@@ -94,7 +97,7 @@
   <header class="site-header" id="siteHeader">
     <div class="container header__inner">
       <a class="brand" href="#inicio" aria-label="AKROMO — voltar ao início">
-        <img class="brand__mark" src="assets/logo-lotus-alpha.webp" alt="" width="484" height="376" decoding="async">
+        <img class="brand__mark" src="assets/logo-lotus-alpha.webp" alt="" width="192" height="149" decoding="async">
         <span class="brand__text">AKROMO<small>SALÃO &amp; INSTITUTO</small></span>
       </a>
 
@@ -123,7 +126,7 @@
   <div class="mobile-menu" id="mobileMenu" role="dialog" aria-modal="true" aria-label="Menu de navegação" aria-hidden="true" inert>
     <div class="mobile-menu__top container">
       <a class="brand" href="#inicio" aria-label="AKROMO — voltar ao início">
-        <img class="brand__mark" src="assets/logo-lotus-alpha.webp" alt="" width="484" height="376" decoding="async">
+        <img class="brand__mark" src="assets/logo-lotus-alpha.webp" alt="" width="192" height="149" decoding="async">
         <span class="brand__text">AKROMO<small>SALÃO &amp; INSTITUTO</small></span>
       </a>
       <button class="mobile-menu__close" type="button" id="menuClose" aria-label="Fechar menu">
@@ -191,7 +194,7 @@
           <p class="hero__eyebrow">A CASA DA TRANSFORMAÇÃO</p>
           <h1 class="hero__title hero__title--lockup" id="heroTitle">
             <span class="sr-only">AKROMO — Beleza que transforma. Poder que floresce.</span>
-            <img src="assets/hero-akromo-lockup.webp" alt="" width="1400" height="776" fetchpriority="high" decoding="async">
+            <img src="assets/hero-akromo-lockup.webp" srcset="assets/hero-akromo-lockup-700.webp 700w, assets/hero-akromo-lockup.webp 1100w" sizes="(min-width: 734px) 660px, 90vw" alt="" width="1100" height="610" fetchpriority="high" decoding="async">
           </h1>
           <p class="hero__brandline"><span>BELEZA QUE TRANSFORMA.</span><span>PODER QUE FLORESCE.</span></p>
           <p class="hero__sub">Não é apenas beleza. É o despertar de uma nova versão de você.</p>
@@ -254,7 +257,7 @@
 
           <figure class="campaign" data-reveal style="--d:.1s">
             <div class="campaign__frame">
-              <img class="campaign__img" src="assets/simbolo-akromo.webp" alt="Lótus cromada e wordmark oficial AKROMO sobre a água escura, com reflexos violetas" width="1600" height="900" loading="lazy" decoding="async" data-parallax data-speed="0.03">
+              <img class="campaign__img" src="assets/simbolo-akromo.webp" alt="Lótus cromada e wordmark oficial AKROMO sobre a água escura, com reflexos violetas" width="1280" height="720" loading="lazy" decoding="async" data-parallax data-speed="0.03">
               <span class="campaign__ticks" aria-hidden="true"></span>
             </div>
             <figcaption>O símbolo AKROMO — a lótus que floresce na água escura.</figcaption>
@@ -274,7 +277,7 @@
           <blockquote class="pullquote" data-split id="historia-title">Da essência nasce a beleza. Da força nasce a transformação.</blockquote>
           <div class="history__copy">
             <figure class="history__emblem" data-reveal>
-              <img src="assets/historia-simbolo.webp" alt="Mulher entre lótus violetas que florescem na água escura, sob luz ametista" width="1199" height="675" loading="lazy" decoding="async">
+              <img src="assets/historia-simbolo.webp" alt="Mulher entre lótus violetas que florescem na água escura, sob luz ametista" width="1000" height="563" loading="lazy" decoding="async">
             </figure>
             <p data-reveal>Como o lótus, que atravessa a água escura para florescer na luz, acreditamos que toda mulher carrega em si a força de renascer. A flor é o nosso símbolo: não a perfeição, mas o florescimento.</p>
             <p class="history__line" data-reveal style="--d:.08s">Mesmo nas profundezas, a beleza encontra seu caminho para florescer.</p>
@@ -316,7 +319,7 @@
         <div class="services__grid">
           <article class="service-card" data-reveal>
             <div class="service-card__media">
-              <img src="assets/servico-cabelo.webp" alt="" width="1600" height="900" loading="lazy" decoding="async">
+              <img src="assets/servico-cabelo.webp" srcset="assets/servico-cabelo-640.webp 640w, assets/servico-cabelo-1000.webp 1000w, assets/servico-cabelo.webp 1200w" sizes="(min-width: 1000px) 420px, (min-width: 640px) 45vw, 92vw" alt="" width="1200" height="675" loading="lazy" decoding="async">
               <span class="service-card__num">01</span>
             </div>
             <div class="service-card__body">
@@ -337,7 +340,7 @@
 
           <article class="service-card" data-reveal style="--d:.06s">
             <div class="service-card__media">
-              <img src="assets/servico-coloracao.webp" alt="" width="1600" height="900" loading="lazy" decoding="async">
+              <img src="assets/servico-coloracao.webp" srcset="assets/servico-coloracao-640.webp 640w, assets/servico-coloracao-1000.webp 1000w, assets/servico-coloracao.webp 1200w" sizes="(min-width: 1000px) 420px, (min-width: 640px) 45vw, 92vw" alt="" width="1200" height="675" loading="lazy" decoding="async">
               <span class="service-card__num">02</span>
             </div>
             <div class="service-card__body">
@@ -358,7 +361,7 @@
 
           <article class="service-card" data-reveal style="--d:.12s">
             <div class="service-card__media">
-              <img src="assets/servico-tratamentos.webp" alt="" width="1600" height="900" loading="lazy" decoding="async">
+              <img src="assets/servico-tratamentos.webp" srcset="assets/servico-tratamentos-640.webp 640w, assets/servico-tratamentos-1000.webp 1000w, assets/servico-tratamentos.webp 1200w" sizes="(min-width: 1000px) 420px, (min-width: 640px) 45vw, 92vw" alt="" width="1200" height="675" loading="lazy" decoding="async">
               <span class="service-card__num">03</span>
             </div>
             <div class="service-card__body">
@@ -379,7 +382,7 @@
 
           <article class="service-card" data-reveal>
             <div class="service-card__media">
-              <img src="assets/servico-maquiagem.webp" alt="" width="1600" height="900" loading="lazy" decoding="async">
+              <img src="assets/servico-maquiagem.webp" srcset="assets/servico-maquiagem-640.webp 640w, assets/servico-maquiagem-1000.webp 1000w, assets/servico-maquiagem.webp 1200w" sizes="(min-width: 1000px) 420px, (min-width: 640px) 45vw, 92vw" alt="" width="1200" height="675" loading="lazy" decoding="async">
               <span class="service-card__num">04</span>
             </div>
             <div class="service-card__body">
@@ -400,7 +403,7 @@
 
           <article class="service-card" data-reveal style="--d:.06s">
             <div class="service-card__media">
-              <img src="assets/servico-nail-design.webp" alt="" width="1600" height="900" loading="lazy" decoding="async">
+              <img src="assets/servico-nail-design.webp" srcset="assets/servico-nail-design-640.webp 640w, assets/servico-nail-design-1000.webp 1000w, assets/servico-nail-design.webp 1200w" sizes="(min-width: 1000px) 420px, (min-width: 640px) 45vw, 92vw" alt="" width="1200" height="675" loading="lazy" decoding="async">
               <span class="service-card__num">05</span>
             </div>
             <div class="service-card__body">
@@ -421,7 +424,7 @@
 
           <article class="service-card" data-reveal style="--d:.12s">
             <div class="service-card__media">
-              <img src="assets/servico-estetica.webp" alt="" width="1600" height="900" loading="lazy" decoding="async">
+              <img src="assets/servico-estetica.webp" srcset="assets/servico-estetica-640.webp 640w, assets/servico-estetica-1000.webp 1000w, assets/servico-estetica.webp 1200w" sizes="(min-width: 1000px) 420px, (min-width: 640px) 45vw, 92vw" alt="" width="1200" height="675" loading="lazy" decoding="async">
               <span class="service-card__num">06</span>
             </div>
             <div class="service-card__body">
@@ -482,7 +485,7 @@
           </div>
 
           <figure class="institute__art" data-reveal style="--d:.1s" data-parallax data-speed="0.03">
-            <img src="assets/instituto-akromo.webp" alt="Lótus metálica com o texto Instituto AKROMO — Formação que Floresce Carreiras" width="1600" height="900" loading="lazy" decoding="async">
+            <img src="assets/instituto-akromo.webp" alt="Lótus metálica com o texto Instituto AKROMO — Formação que Floresce Carreiras" width="1200" height="675" loading="lazy" decoding="async">
             <span class="institute__ticks" aria-hidden="true"></span>
           </figure>
         </div>
@@ -572,8 +575,8 @@
             <figure>
               <button class="art-tile__swap" type="button" aria-pressed="false" aria-label="Trocar imagem de Loiros de Alta Performance">
                 <span class="art-tile__frame">
-                  <img class="art-tile__img" src="assets/gallery-loiros.webp" alt="Arte AKROMO — Loiros de Alta Performance" width="1199" height="675" loading="lazy" decoding="async">
-                  <img class="art-tile__alt" src="assets/gallery-coloracao.webp" alt="Arte AKROMO — Coloração e Iluminação" width="1199" height="675" loading="lazy" decoding="async">
+                  <img class="art-tile__img" src="assets/gallery-loiros.webp" srcset="assets/gallery-loiros-600.webp 600w, assets/gallery-loiros.webp 1000w" sizes="(min-width: 900px) 600px, 92vw" alt="Arte AKROMO — Loiros de Alta Performance" width="1000" height="563" loading="lazy" decoding="async">
+                  <img class="art-tile__alt" src="assets/gallery-coloracao.webp" srcset="assets/gallery-coloracao-600.webp 600w, assets/gallery-coloracao.webp 1000w" sizes="(min-width: 900px) 600px, 92vw" alt="Arte AKROMO — Coloração e Iluminação" width="1000" height="563" loading="lazy" decoding="async">
                   <canvas class="art-tile__canvas" aria-hidden="true"></canvas>
                   <span class="art-tile__grid" aria-hidden="true"></span>
                 </span>
@@ -591,8 +594,8 @@
             <figure>
               <button class="art-tile__swap" type="button" aria-pressed="false" aria-label="Trocar imagem de Cortes Autorais">
                 <span class="art-tile__frame">
-                  <img class="art-tile__img" src="assets/gallery-cortes.webp" alt="Arte AKROMO — Cortes Autorais" width="1199" height="675" loading="lazy" decoding="async">
-                  <img class="art-tile__alt" src="assets/gallery-cabelo-corte.webp" alt="Arte AKROMO — Cabelo e Corte Autoral" width="1199" height="675" loading="lazy" decoding="async">
+                  <img class="art-tile__img" src="assets/gallery-cortes.webp" srcset="assets/gallery-cortes-600.webp 600w, assets/gallery-cortes.webp 1000w" sizes="(min-width: 900px) 600px, 92vw" alt="Arte AKROMO — Cortes Autorais" width="1000" height="563" loading="lazy" decoding="async">
+                  <img class="art-tile__alt" src="assets/gallery-cabelo-corte.webp" srcset="assets/gallery-cabelo-corte-600.webp 600w, assets/gallery-cabelo-corte.webp 1000w" sizes="(min-width: 900px) 600px, 92vw" alt="Arte AKROMO — Cabelo e Corte Autoral" width="1000" height="563" loading="lazy" decoding="async">
                   <canvas class="art-tile__canvas" aria-hidden="true"></canvas>
                   <span class="art-tile__grid" aria-hidden="true"></span>
                 </span>
@@ -610,8 +613,8 @@
             <figure>
               <button class="art-tile__swap" type="button" aria-pressed="false" aria-label="Trocar imagem de Maquiagem de Autor">
                 <span class="art-tile__frame">
-                  <img class="art-tile__img" src="assets/gallery-maquiagem.webp" alt="Arte AKROMO — Maquiagem de Autor" width="1199" height="675" loading="lazy" decoding="async">
-                  <img class="art-tile__alt" src="assets/gallery-maquiagem-2.webp" alt="Arte AKROMO — Maquiagem de Autor em detalhe" width="1199" height="675" loading="lazy" decoding="async">
+                  <img class="art-tile__img" src="assets/gallery-maquiagem.webp" srcset="assets/gallery-maquiagem-600.webp 600w, assets/gallery-maquiagem.webp 1000w" sizes="(min-width: 900px) 600px, 92vw" alt="Arte AKROMO — Maquiagem de Autor" width="1000" height="563" loading="lazy" decoding="async">
+                  <img class="art-tile__alt" src="assets/gallery-maquiagem-2.webp" srcset="assets/gallery-maquiagem-2-600.webp 600w, assets/gallery-maquiagem-2.webp 1000w" sizes="(min-width: 900px) 600px, 92vw" alt="Arte AKROMO — Maquiagem de Autor em detalhe" width="1000" height="563" loading="lazy" decoding="async">
                   <canvas class="art-tile__canvas" aria-hidden="true"></canvas>
                   <span class="art-tile__grid" aria-hidden="true"></span>
                 </span>
@@ -629,8 +632,8 @@
             <figure>
               <button class="art-tile__swap" type="button" aria-pressed="false" aria-label="Trocar imagem de Nail Design">
                 <span class="art-tile__frame">
-                  <img class="art-tile__img" src="assets/gallery-nail.webp" alt="Arte AKROMO — Nail Design" width="1199" height="675" loading="lazy" decoding="async">
-                  <img class="art-tile__alt" src="assets/gallery-nail-2.webp" alt="Arte AKROMO — Nail Design em rosa" width="1199" height="675" loading="lazy" decoding="async">
+                  <img class="art-tile__img" src="assets/gallery-nail.webp" srcset="assets/gallery-nail-600.webp 600w, assets/gallery-nail.webp 1000w" sizes="(min-width: 900px) 600px, 92vw" alt="Arte AKROMO — Nail Design" width="1000" height="563" loading="lazy" decoding="async">
+                  <img class="art-tile__alt" src="assets/gallery-nail-2.webp" srcset="assets/gallery-nail-2-600.webp 600w, assets/gallery-nail-2.webp 1000w" sizes="(min-width: 900px) 600px, 92vw" alt="Arte AKROMO — Nail Design em rosa" width="1000" height="563" loading="lazy" decoding="async">
                   <canvas class="art-tile__canvas" aria-hidden="true"></canvas>
                   <span class="art-tile__grid" aria-hidden="true"></span>
                 </span>
@@ -648,8 +651,8 @@
             <figure>
               <button class="art-tile__swap" type="button" aria-pressed="false" aria-label="Trocar imagem de Estética Facial">
                 <span class="art-tile__frame">
-                  <img class="art-tile__img" src="assets/gallery-estetica.webp" alt="Arte AKROMO — Estética Facial" width="1199" height="675" loading="lazy" decoding="async">
-                  <img class="art-tile__alt" src="assets/gallery-skincare.webp" alt="Arte AKROMO — Estética e Skincare" width="1199" height="675" loading="lazy" decoding="async">
+                  <img class="art-tile__img" src="assets/gallery-estetica.webp" srcset="assets/gallery-estetica-600.webp 600w, assets/gallery-estetica.webp 1000w" sizes="(min-width: 900px) 600px, 92vw" alt="Arte AKROMO — Estética Facial" width="1000" height="563" loading="lazy" decoding="async">
+                  <img class="art-tile__alt" src="assets/gallery-skincare.webp" srcset="assets/gallery-skincare-600.webp 600w, assets/gallery-skincare.webp 1000w" sizes="(min-width: 900px) 600px, 92vw" alt="Arte AKROMO — Estética e Skincare" width="1000" height="563" loading="lazy" decoding="async">
                   <canvas class="art-tile__canvas" aria-hidden="true"></canvas>
                   <span class="art-tile__grid" aria-hidden="true"></span>
                 </span>
@@ -667,8 +670,8 @@
             <figure>
               <button class="art-tile__swap" type="button" aria-pressed="false" aria-label="Trocar imagem de Noivas e Ocasiões">
                 <span class="art-tile__frame">
-                  <img class="art-tile__img" src="assets/gallery-noivas.webp" alt="Arte AKROMO — Noivas e Ocasiões" width="1199" height="675" loading="lazy" decoding="async">
-                  <img class="art-tile__alt" src="assets/gallery-lotus.webp" alt="Arte AKROMO — Lótus AKROMO" width="1199" height="675" loading="lazy" decoding="async">
+                  <img class="art-tile__img" src="assets/gallery-noivas.webp" srcset="assets/gallery-noivas-600.webp 600w, assets/gallery-noivas.webp 1000w" sizes="(min-width: 900px) 600px, 92vw" alt="Arte AKROMO — Noivas e Ocasiões" width="1000" height="563" loading="lazy" decoding="async">
+                  <img class="art-tile__alt" src="assets/gallery-lotus.webp" srcset="assets/gallery-lotus-600.webp 600w, assets/gallery-lotus.webp 1000w" sizes="(min-width: 900px) 600px, 92vw" alt="Arte AKROMO — Lótus AKROMO" width="1000" height="563" loading="lazy" decoding="async">
                   <canvas class="art-tile__canvas" aria-hidden="true"></canvas>
                   <span class="art-tile__grid" aria-hidden="true"></span>
                 </span>
@@ -720,7 +723,7 @@
         <div class="afro__grid">
           <article class="afro-card" data-reveal>
             <figure class="afro-card__media">
-              <img class="afro-card__img" src="assets/afro-01.webp" alt="Arte do módulo de corte em cabelo crespo e cacheado" width="900" height="1125" loading="lazy" decoding="async">
+              <img class="afro-card__img" src="assets/afro-01.webp" srcset="assets/afro-01-480.webp 480w, assets/afro-01-720.webp 720w, assets/afro-01.webp 900w" sizes="(min-width: 1024px) 420px, (min-width: 640px) 45vw, 92vw" alt="Arte do módulo de corte em cabelo crespo e cacheado" width="900" height="1125" loading="lazy" decoding="async">
             </figure>
             <div class="afro-card__body">
               <div class="afro-card__head"><span class="tag">MÓDULO PRÁTICO</span><span class="afro-card__num">01</span></div>
@@ -733,7 +736,7 @@
 
           <article class="afro-card" data-reveal style="--d:.06s">
             <figure class="afro-card__media">
-              <img class="afro-card__img" src="assets/afro-02.webp" alt="Arte do módulo de definição e fitagem de cachos" width="900" height="1125" loading="lazy" decoding="async">
+              <img class="afro-card__img" src="assets/afro-02.webp" srcset="assets/afro-02-480.webp 480w, assets/afro-02-720.webp 720w, assets/afro-02.webp 900w" sizes="(min-width: 1024px) 420px, (min-width: 640px) 45vw, 92vw" alt="Arte do módulo de definição e fitagem de cachos" width="900" height="1125" loading="lazy" decoding="async">
             </figure>
             <div class="afro-card__body">
               <div class="afro-card__head"><span class="tag">MÓDULO PRÁTICO</span><span class="afro-card__num">02</span></div>
@@ -746,7 +749,7 @@
 
           <article class="afro-card" data-reveal style="--d:.12s">
             <figure class="afro-card__media">
-              <img class="afro-card__img" src="assets/afro-03.webp" alt="Arte do módulo de tranças e penteados afro" width="900" height="1125" loading="lazy" decoding="async">
+              <img class="afro-card__img" src="assets/afro-03.webp" srcset="assets/afro-03-480.webp 480w, assets/afro-03-720.webp 720w, assets/afro-03.webp 900w" sizes="(min-width: 1024px) 420px, (min-width: 640px) 45vw, 92vw" alt="Arte do módulo de tranças e penteados afro" width="900" height="1125" loading="lazy" decoding="async">
             </figure>
             <div class="afro-card__body">
               <div class="afro-card__head"><span class="tag">MÓDULO PRÁTICO</span><span class="afro-card__num">03</span></div>
@@ -759,7 +762,7 @@
 
           <article class="afro-card" data-reveal>
             <figure class="afro-card__media">
-              <img class="afro-card__img" src="assets/afro-04.webp" alt="Arte do módulo de coloração e descoloração em cabelo afro" width="900" height="1125" loading="lazy" decoding="async">
+              <img class="afro-card__img" src="assets/afro-04.webp" srcset="assets/afro-04-480.webp 480w, assets/afro-04-720.webp 720w, assets/afro-04.webp 900w" sizes="(min-width: 1024px) 420px, (min-width: 640px) 45vw, 92vw" alt="Arte do módulo de coloração e descoloração em cabelo afro" width="900" height="1125" loading="lazy" decoding="async">
             </figure>
             <div class="afro-card__body">
               <div class="afro-card__head"><span class="tag">MÓDULO TÉCNICO</span><span class="afro-card__num">04</span></div>
@@ -772,7 +775,7 @@
 
           <article class="afro-card" data-reveal style="--d:.06s">
             <figure class="afro-card__media">
-              <img class="afro-card__img" src="assets/afro-05.webp" alt="Arte do módulo de saúde e tratamento do fio" width="900" height="1125" loading="lazy" decoding="async">
+              <img class="afro-card__img" src="assets/afro-05.webp" srcset="assets/afro-05-480.webp 480w, assets/afro-05-720.webp 720w, assets/afro-05.webp 900w" sizes="(min-width: 1024px) 420px, (min-width: 640px) 45vw, 92vw" alt="Arte do módulo de saúde e tratamento do fio" width="900" height="1125" loading="lazy" decoding="async">
             </figure>
             <div class="afro-card__body">
               <div class="afro-card__head"><span class="tag">MÓDULO TÉCNICO</span><span class="afro-card__num">05</span></div>
@@ -785,7 +788,7 @@
 
           <article class="afro-card" data-reveal style="--d:.12s">
             <figure class="afro-card__media">
-              <img class="afro-card__img" src="assets/afro-06.webp" alt="Arte do módulo de transição capilar e identidade" width="900" height="1125" loading="lazy" decoding="async">
+              <img class="afro-card__img" src="assets/afro-06.webp" srcset="assets/afro-06-480.webp 480w, assets/afro-06-720.webp 720w, assets/afro-06.webp 900w" sizes="(min-width: 1024px) 420px, (min-width: 640px) 45vw, 92vw" alt="Arte do módulo de transição capilar e identidade" width="900" height="1125" loading="lazy" decoding="async">
             </figure>
             <div class="afro-card__body">
               <div class="afro-card__head"><span class="tag">TEORIA &amp; PRÁTICA</span><span class="afro-card__num">06</span></div>
@@ -949,7 +952,7 @@
 
               <div class="booking-info__links">
                 <a class="contact-wa" href="https://wa.me/5535998981297" target="_blank" rel="noopener" data-wa>
-                  <img class="contact-gem" src="assets/whatsapp-gem.webp" alt="" width="512" height="512" loading="lazy" decoding="async">
+                  <img class="contact-gem" src="assets/whatsapp-gem.webp" alt="" width="192" height="192" loading="lazy" decoding="async">
                   <span data-wa-display>(35) 99898-1297</span>
                 </a>
                 <a href="mailto:contato@akromo.com.br">
@@ -977,7 +980,7 @@
       <div class="footer__top">
         <div class="footer__brand">
           <a class="brand" href="#inicio" aria-label="AKROMO — voltar ao início">
-            <img class="brand__mark" src="assets/logo-lotus-alpha.webp" alt="" width="484" height="376" loading="lazy" decoding="async">
+            <img class="brand__mark" src="assets/logo-lotus-alpha.webp" alt="" width="192" height="149" loading="lazy" decoding="async">
             <span class="brand__text">AKROMO<small>SALÃO &amp; INSTITUTO</small></span>
           </a>
           <p class="footer__slogan">Floresça sem limites.<br>Transforme sem medo.<br>Seja inesquecível.</p>
@@ -1014,7 +1017,7 @@
       </div>
 
       <div class="footer__wordmark" aria-hidden="true">
-        <img class="footer__wordmark-img" src="assets/hero-akromo-lockup.webp" alt="" width="1400" height="776" loading="lazy" decoding="async">
+        <img class="footer__wordmark-img" src="assets/hero-akromo-lockup.webp" srcset="assets/hero-akromo-lockup-700.webp 700w, assets/hero-akromo-lockup.webp 1100w" sizes="620px" alt="" width="1100" height="610" loading="lazy" decoding="async">
       </div>
 
       <div class="footer__bottom">
@@ -1029,7 +1032,7 @@
   </footer>
 
   <a class="wa-fab" href="https://wa.me/5535998981297" target="_blank" rel="noopener" data-wa aria-label="Falar com a AKROMO no WhatsApp">
-    <img class="wa-fab__gem" src="assets/whatsapp-gem.webp" alt="" width="512" height="512" decoding="async">
+    <img class="wa-fab__gem" src="assets/whatsapp-gem.webp" alt="" width="192" height="192" decoding="async">
     <span class="wa-fab__tip" aria-hidden="true">Fale no WhatsApp</span>
   </a>
 
