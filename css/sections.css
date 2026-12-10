@@ -703,18 +703,51 @@
 
 .course-card {
   position: relative;
+  isolation: isolate;
+  overflow: hidden;
   display: flex;
   flex-direction: column;
   padding: clamp(1.5rem, 2.4vw, 2.2rem);
   border: 1px solid var(--border-faint);
   background: rgba(var(--c-950-rgb), 0.35);
-  transition: background-color 0.5s var(--ease), border-color 0.5s var(--ease);
+  transition: border-color 0.5s var(--ease);
+}
+
+.course-card::before {
+  content: "";
+  position: absolute;
+  inset: -6%;
+  z-index: -2;
+  background-image: var(--course-img, none);
+  background-size: cover;
+  background-position: center;
+  filter: saturate(0.95) brightness(0.96);
+  opacity: 0.92;
+  transform: scale(1.02);
+  pointer-events: none;
+  transition: opacity 0.6s var(--ease), transform 1s var(--ease);
+}
+
+.course-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background:
+    radial-gradient(120% 90% at 12% 0%, rgba(var(--c-500-rgb), 0.14), transparent 58%),
+    linear-gradient(180deg, rgba(var(--c-950-rgb), 0.42) 0%, rgba(var(--c-950-rgb), 0.7) 52%, rgba(var(--c-950-rgb), 0.88) 100%);
+  pointer-events: none;
 }
 
 .course-card:hover,
 .course-card:focus-within {
-  background: rgba(var(--c-800-rgb), 0.18);
   border-color: rgba(var(--c-500-rgb), 0.45);
+}
+
+.course-card:hover::before,
+.course-card:focus-within::before {
+  opacity: 1;
+  transform: scale(1.06);
 }
 
 .course-card__top {
@@ -756,11 +789,19 @@
 }
 
 .course-card__meta {
-  font-size: 0.56rem;
-  letter-spacing: 0.18em;
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  padding: 0.38rem 0.62rem;
+  border: 1px solid rgba(var(--c-300-rgb), 0.24);
+  border-radius: 999px;
+  background: rgba(var(--c-950-rgb), 0.52);
+  font-size: 0.6rem;
+  font-weight: 500;
+  letter-spacing: 0.16em;
   text-transform: uppercase;
-  color: var(--c-500) !important;
-  margin-bottom: 0.9rem;
+  color: var(--c-100) !important;
+  margin-bottom: 1rem;
 }
 
 .course-card > p:not(.course-card__meta) {
